@@ -8,6 +8,3 @@ Three supervised classification models were developed and evaluated: **Random Fo
 
 PM2.5 values were converted into Air Quality Index (AQI) categories based on the Chinese AQI standards. During analysis, a significant class imbalance was identified, so each model was trained twice frist on **imbalanced dataset**, followed with **pruned** subset.
 
-Semen Boianivskyi
-
-SID: **13953805**
